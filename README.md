@@ -15,7 +15,7 @@
 
 Aplikasi NegoroKepri telah di-deploy dan dapat diakses secara online melalui browser.
 
-**[🌐 KUNJUNGI APLIKASI NEGOROKePRI](https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/)**
+**[🌐 KUNJUNGI APLIKASI NEGOROKEPRI](https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/)**
 
 ---
 
