@@ -349,7 +349,9 @@ except Exception as exc:
     st.stop()
 
 with st.sidebar:
-    st.image("assets/logo.png", width=150)
+    BASE_DIR = Path(__file__).resolve().parent
+
+    st.image(str(BASE_DIR / "assets" / "logo.png"), width=150)
 
     st.markdown("## NegoroKepri")
     st.caption("Jelajahi wisata bahari Kepulauan Riau")
