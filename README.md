@@ -1,4 +1,4 @@
-# 🌏 NEGOROKePRI
+# 🌏 NEGORO-KEPRI
 ### Final Project – Kecerdasan Buatan
 
 **NegoroKepri** merupakan aplikasi berbasis kecerdasan buatan yang dikembangkan sebagai proyek akhir mata kuliah Kecerdasan Buatan. Aplikasi ini berfokus pada penyajian informasi dan eksplorasi potensi wisata di Kepulauan Riau.
