@@ -11,6 +11,19 @@
 
 ---
 
+### 👥 Anggota Kelompok 9
+
+| No. | Nama Anggota | NIM |
+|:---:|---|:---:|
+| 1 | Syah Levi Rayyan Ramadhan | 2501020107 |
+| 2 | Andre Zulyan Pratama | 2501020115 |
+| 3 | Lukman Nur Hakim | 2501020129 |
+| 4 | Mohamad Imam Merintria | 2501020137 |
+| 5 | Doni Susanto | 2501020139 |
+| 6 | Muhammad Ode Excel Nurahmanudin | 2501020147 |
+
+---
+
 ### 🚀 Akses Aplikasi
 
 Aplikasi NegoroKepri telah di-deploy dan dapat diakses secara online melalui browser.
@@ -59,4 +72,4 @@ Proyek ini bertujuan untuk menerapkan konsep dan metode kecerdasan buatan ke dal
 
 **Final Project – Mata Kuliah Kecerdasan Buatan**
 
-Dikembangkan sebagai bagian dari penyelesaian tugas akhir mata kuliah Kecerdasan Buatan.
+Dikembangkan oleh **Kelompok 9** sebagai bagian dari penyelesaian tugas akhir mata kuliah Kecerdasan Buatan.
