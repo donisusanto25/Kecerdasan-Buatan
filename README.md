@@ -103,4 +103,12 @@ Melalui pengembangan NegoroKepri, diharapkan teknologi kecerdasan buatan dapat d
 
 ---
 
-\<p align="center">   \<b>🌏 NEGORO-KEPRI\</b>\<br/>   Proyek Akhir Mata Kuliah Kecerdasan Buatan\<br/>   Dikembangkan oleh \<b>Kelompok 9\</b> \</p>
+---
+
+<p align="center">
+  <strong>🌏 NEGORO-KEPRI</strong>
+  <br/>
+  Proyek Akhir Mata Kuliah Kecerdasan Buatan
+  <br/>
+  Dikembangkan oleh <strong>Kelompok 9</strong>
+</p>
