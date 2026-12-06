@@ -57,7 +57,11 @@ Proyek NEGORO-KEPRI dikembangkan secara kolaboratif oleh enam anggota Kelompok 9
 
 Aplikasi NegoroKepri telah di-deploy dan dapat diakses secara online melalui browser.
 
-\<p align="center">   \<a href="[https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/](https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/)">     \<img src="[https://img.shields.io/badge/BUKA_APLIKASI-NEGORO--KEPRI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/BUKA_APLIKASI-NEGORO--KEPRI-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/">
+    <img src="https://img.shields.io/badge/BUKA_APLIKASI-NEGORO--KEPRI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Buka Aplikasi NegoroKepri" />
+  </a>
+</p>
 
 ## ✨ Tentang Proyek
 
