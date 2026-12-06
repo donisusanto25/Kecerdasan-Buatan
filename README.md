@@ -1,7 +1,22 @@
 # 🌏 NEGORO-KEPRI
+
+### Aplikasi Rekomendasi Wisata Bahari Berbasis Kecerdasan Buatan
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Proyek-Proyek_Akhir-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Teknologi-Python-yellow?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-red?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kelompok-Kelompok_9-green?style=for-the-badge" />
+</p>
+
+<p align="center">
+  **Proyek Akhir – Mata Kuliah Kecerdasan Buatan**
+</p>
 ### Final Project – Kecerdasan Buatan
 
-**NegoroKepri** merupakan aplikasi berbasis kecerdasan buatan yang dikembangkan sebagai proyek akhir mata kuliah Kecerdasan Buatan. Aplikasi ini berfokus pada penyajian informasi dan eksplorasi potensi wisata di Kepulauan Riau.
+Pengembangan Aplikasi Rekomendasi Wisata Bahari Berbasis Kecerdasan Buatan (AI) di Kepulauan Riau: NegoroKepri
+
+NegoroKepri merupakan aplikasi berbasis kecerdasan buatan yang dikembangkan sebagai proyek akhir mata kuliah Kecerdasan Buatan. Aplikasi ini berfokus pada penyajian informasi dan eksplorasi potensi wisata bahari di wilayah Kepulauan Riau.
 
 ---
 
@@ -70,6 +85,8 @@ Proyek ini bertujuan untuk menerapkan konsep dan metode kecerdasan buatan ke dal
 
 ---
 
-**Final Project – Mata Kuliah Kecerdasan Buatan**
-
-Dikembangkan oleh **Kelompok 9** sebagai bagian dari penyelesaian tugas akhir mata kuliah Kecerdasan Buatan.
+<p align="center">
+  <b>NEGORO-KEPRI</b><br/>
+  Final Project – Artificial Intelligence<br/>
+  Dikembangkan oleh Kelompok 9
+</p>
