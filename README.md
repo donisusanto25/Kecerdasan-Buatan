@@ -1,10 +1,9 @@
 # 🌏 NEGORO-KEPRI
-
 ### Aplikasi Rekomendasi Wisata Bahari Berbasis Kecerdasan Buatan
 
 <p align="center">
   <img src="https://img.shields.io/badge/Proyek-Proyek_Akhir-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Teknologi-Python-yellow?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bahasa-Python-yellow?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Framework-Streamlit-red?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Kelompok-Kelompok_9-green?style=for-the-badge" />
 </p>
@@ -12,21 +11,20 @@
 <p align="center">
   **Proyek Akhir – Mata Kuliah Kecerdasan Buatan**
 </p>
-### Final Project – Kecerdasan Buatan
 
-Pengembangan Aplikasi Rekomendasi Wisata Bahari Berbasis Kecerdasan Buatan (AI) di Kepulauan Riau: NegoroKepri
+---
+
+## 📖 Judul Laporan
+
+**LAPORAN PROYEK KECERDASAN BUATAN: PENGEMBANGAN APLIKASI REKOMENDASI WISATA BAHARI BERBASIS KECERDASAN BUATAN (AI) DI KEPULAUAN RIAU – WISATA BAHARI "NEGORO-KEPRI"**
 
 NegoroKepri merupakan aplikasi berbasis kecerdasan buatan yang dikembangkan sebagai proyek akhir mata kuliah Kecerdasan Buatan. Aplikasi ini berfokus pada penyajian informasi dan eksplorasi potensi wisata bahari di wilayah Kepulauan Riau.
 
----
-
-### 👩‍🏫 Dosen Pengampu
+## 👩‍🏫 Dosen Pengampu
 
 **Nurul Hayaty, S.T., M.Cs.**
 
----
-
-### 👥 Anggota Kelompok 9
+## 👥 Anggota Kelompok 9
 
 | No. | Nama Anggota | NIM |
 |:---:|---|:---:|
@@ -39,54 +37,58 @@ NegoroKepri merupakan aplikasi berbasis kecerdasan buatan yang dikembangkan seba
 
 ---
 
-### 🚀 Akses Aplikasi
+## 🚀 Akses Aplikasi
 
 Aplikasi NegoroKepri telah di-deploy dan dapat diakses secara online melalui browser.
 
-**[🌐 KUNJUNGI APLIKASI NEGOROKEPRI](https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/)**
+<p align="center">
+  <a href="https://kecerdasan-buatan-a2sscavnbcexyxjcgtqrse.streamlit.app/">
+    <img src="https://img.shields.io/badge/BUKA_APLIKASI-NEGORO--KEPRI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+</p>
 
----
+## ✨ Tentang Proyek
 
-### ✨ Tentang Proyek
+NegoroKepri dikembangkan untuk menghadirkan sebuah platform informasi wisata bahari yang memanfaatkan teknologi pemrograman Python dan konsep kecerdasan buatan.
 
-NegoroKepri dikembangkan untuk menghadirkan sebuah platform informasi wisata yang memanfaatkan teknologi pemrograman Python dan konsep kecerdasan buatan.
+Proyek ini mengintegrasikan pengolahan data, visualisasi informasi, serta fitur pendukung untuk membantu pengguna mengenal dan mengeksplorasi potensi wisata bahari Kepulauan Riau.
 
-Proyek ini mengintegrasikan pengolahan data, visualisasi informasi, serta fitur pendukung untuk membantu pengguna mengenal potensi wisata Kepulauan Riau.
+## 🎯 Fitur Aplikasi
 
-### 🎯 Fitur Aplikasi
-
-- **Informasi Wisata** – Menampilkan informasi destinasi wisata.
+- **Informasi Wisata** – Menampilkan informasi destinasi wisata di Kepulauan Riau.
 - **Rekomendasi Wisata** – Mendukung eksplorasi destinasi berdasarkan pengolahan data.
 - **Prediksi Decision Tree** – Mengimplementasikan algoritma Decision Tree menggunakan dataset simulasi.
 - **Informasi Cuaca** – Menyajikan informasi cuaca melalui Open-Meteo.
 - **Informasi Kondisi Laut** – Menampilkan informasi kondisi laut berdasarkan data layanan cuaca.
 
-### 🛠️ Teknologi yang Digunakan
+## 🛠️ Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
 | Python | Bahasa pemrograman utama |
-| Streamlit | Framework aplikasi web |
-| Pandas | Pengolahan dataset |
+| Streamlit | Framework pengembangan aplikasi web |
+| Pandas | Pengolahan dan analisis dataset |
 | Decision Tree | Algoritma kecerdasan buatan |
 | Open-Meteo API | Sumber informasi cuaca dan laut |
 
-### 📚 Dokumentasi Proyek
+## 📚 Dokumentasi Proyek
 
-Repository ini menyediakan tiga komponen utama:
+Repository ini menyediakan tiga komponen utama sebagai dokumentasi proyek akhir:
 
-- 📄 **Laporan Final** – Dokumentasi keseluruhan proyek.
-- 📊 **PPT Presentasi** – Materi presentasi proyek akhir.
-- 💻 **Source Code** – Implementasi aplikasi NegoroKepri.
+- 📄 **Laporan Final** – Dokumentasi keseluruhan proses pengembangan proyek.
+- 📊 **PPT Presentasi** – Materi presentasi proyek akhir mata kuliah Kecerdasan Buatan.
+- 💻 **Source Code** – Kumpulan kode program aplikasi NegoroKepri.
 
-### 🎓 Tujuan Proyek
+## 🎓 Tujuan Proyek
 
-Proyek ini bertujuan untuk menerapkan konsep dan metode kecerdasan buatan ke dalam sebuah aplikasi yang dapat digunakan sebagai sarana informasi dan eksplorasi potensi wisata daerah Kepulauan Riau.
+Proyek ini bertujuan untuk menerapkan konsep dan metode kecerdasan buatan ke dalam sebuah aplikasi yang dapat digunakan sebagai sarana informasi dan eksplorasi potensi wisata bahari daerah Kepulauan Riau.
+
+Melalui pengembangan NegoroKepri, diharapkan teknologi kecerdasan buatan dapat dimanfaatkan untuk mendukung pengenalan dan pengembangan potensi pariwisata daerah.
 
 ---
 
 <p align="center">
-  <b>NEGORO-KEPRI</b><br/>
-  Final Project – Artificial Intelligence<br/>
-  Dikembangkan oleh Kelompok 9
+  <b>🌏 NEGORO-KEPRI</b><br/>
+  Proyek Akhir Mata Kuliah Kecerdasan Buatan<br/>
+  Dikembangkan oleh <b>Kelompok 9</b>
 </p>
