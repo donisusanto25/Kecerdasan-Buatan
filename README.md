@@ -2,16 +2,16 @@
 
 ### Aplikasi Rekomendasi Wisata Bahari Berbasis Kecerdasan Buatan
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Proyek-Proyek_Akhir-blue?style=for-the-badge](https://img.shields.io/badge/Proyek-Proyek_Akhir-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Teknologi-Python-yellow?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Teknologi-Python-yellow?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Framework-Streamlit-red?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Framework-Streamlit-red?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Kelompok-Kelompok_9-green?style=for-the-badge](https://img.shields.io/badge/Kelompok-Kelompok_9-green?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Proyek-Proyek_Akhir-blue?style=for-the-badge" alt="Proyek Akhir" />
+  <img src="https://img.shields.io/badge/Teknologi-Python-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-red?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Kelompok-Kelompok_9-green?style=for-the-badge" alt="Kelompok 9" />
+</p>
 
-\<p align="center">
-&#x20; \*\*Proyek Akhir – Mata Kuliah Kecerdasan Buatan\*\*
-\</p>
+<p align="center">
+  <strong>Proyek Akhir – Mata Kuliah Kecerdasan Buatan</strong>
+</p>
 
 ---
 
